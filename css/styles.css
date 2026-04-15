@@ -1,0 +1,105 @@
+
+body.home {
+  background-image: linear-gradient(
+      rgba(244, 248, 252, 0.75),
+      rgba(244, 248, 252, 0.75)
+    ),
+    url("../images/homeless1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+
+
+/* ===== Header ===== */
+header {
+  background-color: #0b3c5d; /* deep professional blue */
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ===== Navigation ===== */
+nav {
+  background-color: #1d70a2; /* medium blue */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 10px 0;
+}
+
+nav li {
+  margin: 0 15px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.88); /* semi-transparent */
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ===== Headings ===== */
+h1, h2 {
+  color: #0b3c5d;
+}
+
+/* ===== Images ===== */
+.standard-img {
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border-radius: 4px;
+}
+
+/* ===== Tables ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #1d70a2;
+  color: #ffffff;
+  padding: 10px;
+}
+
+td {
+  border: 1px solid #cccccc;
+  padding: 10px;
+}
+
+/* ===== Forms ===== */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, textarea {
+  margin-bottom: 10px;
+}
